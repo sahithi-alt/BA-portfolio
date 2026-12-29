@@ -1,0 +1,206 @@
+/* =================================
+   SAHITHI - BUSINESS ANALYST PORTFOLIO
+   ================================= */
+
+/* Global Settings */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #300018;
+    color: #ffffff;
+    line-height: 1.6;
+}
+
+/* Navigation Bar */
+
+header {
+    background: #200010;
+    padding: 20px 8%;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #ff1685;
+    font-size: 28px;
+    letter-spacing: 2px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #ff1685;
+}
+
+/* Home Section */
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    padding: 60px 10%;
+    background: linear-gradient(
+        135deg,
+        #300018,
+        #57002d,
+        #240012
+    );
+}
+
+.hero-content {
+    max-width: 750px;
+}
+
+.hero-content h3 {
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.hero-content h1 {
+    font-size: 65px;
+    margin-bottom: 10px;
+}
+
+.hero-content h1 span {
+    color: #ff1685;
+}
+
+.hero-content h2 {
+    font-size: 32px;
+    color: #ff75b5;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 18px;
+    margin-bottom: 30px;
+    color: #f5dce9;
+}
+
+/* Buttons */
+
+.btn {
+    display: inline-block;
+    background: #e90074;
+    color: white;
+    padding: 13px 28px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #ff4ba0;
+    transform: translateY(-3px);
+}
+
+/* Common Section Settings */
+
+section:not(.hero) {
+    padding: 80px 10%;
+    text-align: center;
+}
+
+section h2 {
+    font-size: 36px;
+    color: #ff1685;
+    margin-bottom: 25px;
+}
+
+section p {
+    font-size: 17px;
+    color: #f5dce9;
+}
+
+/* Project Section */
+
+#projects {
+    background: #3c0020;
+}
+
+.project-card {
+    background: #57002d;
+    padding: 35px;
+    margin: 30px auto;
+    max-width: 600px;
+    border-radius: 15px;
+    border: 1px solid #a90058;
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 30px rgba(233, 0, 116, 0.25);
+}
+
+.project-card h3 {
+    color: #ff75b5;
+    margin-bottom: 15px;
+}
+
+/* Footer */
+
+footer {
+    background: #200010;
+    text-align: center;
+    padding: 25px;
+    color: #f5dce9;
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        padding: 60px 7%;
+    }
+
+    .hero-content h1 {
+        font-size: 42px;
+    }
+
+    .hero-content h2 {
+        font-size: 25px;
+    }
+
+    section:not(.hero) {
+        padding: 60px 7%;
+    }
+}
